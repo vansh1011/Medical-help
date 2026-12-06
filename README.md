@@ -1,6 +1,10 @@
 # Medical Help
 
-A web app focused on helping users manage their medical data with the help of AI.
+MediQ is a full stack AI health assistant that brings medical documents, AI guidance and nearby healthcare services into one place. Users upload medical reports as PDFs and ask questions about them in a chat powered by the Google Gemini API, which keeps multi-turn conversation history so follow-up questions stay in context.
+
+Built with React, Node.js, Express and MongoDB. Reports are uploaded through a multer pipeline and stored on Cloudinary. Deployed to production, including fixes for PDF upload buffering issues, MongoDB Atlas DNS failures and Gemini API quota limits.
+
+MediQ is an informational tool and not a substitute for professional medical advice.
 
 ---
 
